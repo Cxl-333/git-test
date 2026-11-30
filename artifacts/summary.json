@@ -1,0 +1,12 @@
+[
+  {
+    "device": "手机A",
+    "score": 85,
+    "result": "通过"
+  },
+  {
+    "device": "手机B",
+    "score": 55,
+    "result": "未通过"
+  }
+]
