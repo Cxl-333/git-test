@@ -1,1 +1,5 @@
-print("新增测试记录功能")
+text = "  ADB Camera ERROR  "
+clean = text.strip()
+res = clean.replace("ERROR", "WARNING")
+print(res)
+print(len(res))
