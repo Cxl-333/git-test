@@ -1,5 +1,10 @@
+#虚拟环境文件夹
 .venv/
+#Python 的“缓存废渣”
 __pycache__/
+#PyCharm 的“私人日记本”
 .idea/
+#任何后缀叫 .pyc 的文件
 *.pyc
+#机密配置文件（这个极其重要！）
 .env
