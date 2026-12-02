@@ -21,4 +21,6 @@ logging.error("安装失败")
 print(datetime.now().isoformat())
 print(datetime.now().isoformat())
 print("自动化太爽了")
+print("自动化太爽了")
+print("自动化太爽了")
 
