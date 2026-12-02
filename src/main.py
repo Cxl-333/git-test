@@ -19,5 +19,6 @@ logging.warning("电量偏低")
 logging.error("安装失败")
 # 9. 打印当前时间
 print(datetime.now().isoformat())
+print(datetime.now().isoformat())
 
 
