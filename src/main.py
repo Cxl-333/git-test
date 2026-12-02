@@ -20,5 +20,5 @@ logging.error("安装失败")
 # 9. 打印当前时间
 print(datetime.now().isoformat())
 print(datetime.now().isoformat())
-
+print("自动化太爽了")
 
